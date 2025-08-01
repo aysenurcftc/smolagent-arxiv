@@ -1,0 +1,7 @@
+.env
+.venv
+.idea/
+__pycache__/
+gradio_cached_examples/
+gradio_temp_files/
+gradio_log.txt

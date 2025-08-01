@@ -1,0 +1,5 @@
+smolagents
+requests
+arxiv
+gradio
+python-dotenv
